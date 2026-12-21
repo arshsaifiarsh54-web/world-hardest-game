@@ -1,0 +1,6 @@
+{
+  "name": "Precision Gauntlet",
+  "description": "High-craft precision obstacle game featuring 50 realistic worlds, 1,000 coordinated levels, real-time multiplayer rooms, and a custom level creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
